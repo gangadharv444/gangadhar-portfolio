@@ -1,0 +1,153 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Gangadhar V} \\ \vspace{1pt}
+    \small +91 8197094388 $|$ \href{mailto:gangadharv.444@gmail.com}{\underline{gangadharv.444@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/gangadhar-v-776152385/}{\underline{linkedin.com/in/gangadhar-v}} $|$
+    \href{https://github.com/gangadharv444}{\underline{github.com/gangadharv444}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+Data Science engineering student and AI/ML Developer with a strong foundation in deep learning, REST APIs, and full-stack web development. Experienced in building end-to-end intelligent systems, ranging from predictive machine learning models to offline RAG-based AI assistants.
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Sai Vidya Institute of Technology}{Bengaluru, India}
+      {B.E., Computer Science and Engineering (Data Science) $|$ CGPA: 8.39/10}{Sep. 2023 -- Present}
+    \resumeSubheading
+      {Sree Venkateshwara PU College}{Bengaluru, India}
+      {Pre University Course (PCMCs) $|$ Score: 91.16\%}{Aug. 2021 -- Aug. 2023}
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, JavaScript, C/C++, Java, SQL, HTML/CSS} \\
+     \textbf{Frameworks}{: React.js, Next.js, Node.js, Express.js, FastAPI} \\
+     \textbf{AI/ML}{: Deep Learning, Neural Networks, TensorFlow, PyTorch, XGBoost, Llama-3 RAG} \\
+     \textbf{Tools \& Databases}{: Git, MongoDB, PostgreSQL, Jupyter, VS Code}
+    }}
+ \end{itemize}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Smart Court Assistant} $|$ \emph{Python, Llama-3, RAG, OCR}}{}
+          \resumeItemListStart
+            \resumeItem{Architected a 100\% offline, air-gapped legal AI assistant for the Indian Judiciary, ensuring zero data leakage for sensitive legal documents.}
+            \resumeItem{Integrated a localized Llama-3 model with Retrieval-Augmented Generation (RAG), reducing manual document retrieval time by 85\% while maintaining high factual accuracy.}
+            \resumeItem{Engineered a deterministic IPC-to-BNS transition mapping algorithm indexing 350+ legal sections, and implemented regional language OCR.}
+            \resumeItem{\textbf{GitHub:} \href{https://github.com/gangadharv444/smart-court-assistant-}{\underline{github.com/gangadharv444/smart-court-assistant-}}}
+          \resumeItemListEnd
+          
+      \resumeProjectHeading
+          {\textbf{PowerProphet} $|$ \emph{Next.js, FastAPI, XGBoost, MongoDB}}{}
+          \resumeItemListStart
+            \resumeItem{Developed an ML-powered risk prediction system utilizing XGBoost to forecast power outages across Karnataka, achieving a prediction accuracy of 89\% on 28,000+ historical records.}
+            \resumeItem{Built a high-performance REST API using FastAPI to serve machine learning predictions with sub-50ms latency.}
+            \resumeItem{Designed a responsive Next.js dashboard integrated with MongoDB, enabling real-time visualization of outage risk metrics for 8 regional districts.}
+            \resumeItem{\textbf{GitHub:} \href{https://github.com/gangadharv444/PowerProphet}{\underline{github.com/gangadharv444/PowerProphet}}}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Meal Rescue Planner} $|$ \emph{React.js, UI/UX Design}}{}
+          \resumeItemListStart
+            \resumeItem{Engineered a responsive React.js frontend application dedicated to optimizing meal planning and reducing food waste.}
+            \resumeItem{Implemented complex UI/UX features with modern web standards, reducing user navigation friction and improving core workflow speed by 40\% using React Query caching.}
+            \resumeItem{Managed complex frontend application state across 15+ interactive components to handle dynamic user food-rescue data efficiently.}
+            \resumeItem{\textbf{GitHub:} \href{https://github.com/gangadharv444/Meal-Rescue-Planner---Frontend}{\underline{github.com/gangadharv444/Meal-Rescue-Planner---Frontend}}}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------ACHIEVEMENTS-----------
+\section{Achievements \& Extracurricular}
+  \resumeSubHeadingListStart
+    \resumeSubItem{\href{https://leetcode.com/u/gangadharv/}{\underline{Solved 200+ data structures and algorithms problems on LeetCode}}, demonstrating strong analytical skills.}
+    \resumeSubItem{Active member of the Big-O College Club, participating in coding challenges and technical discussions.}
+  \resumeSubHeadingListEnd
+
+\end{document}
